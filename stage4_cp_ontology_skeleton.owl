@@ -1,0 +1,314 @@
+<?xml version="1.0"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+  xml:base="http://w3id.org/child-protection-bfo#">
+  <owl:Ontology rdf:about=""/>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#Child">
+    <rdfs:label xml:lang="en">child</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#ChildSexualAbuseMaterial">
+    <rdfs:label xml:lang="en">child sexual abuse material</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#ChildSexualExploitation">
+    <rdfs:label xml:lang="en">child sexual exploitation</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#AgeVerification">
+    <rdfs:label xml:lang="en">age verification</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#ParentalConsent">
+    <rdfs:label xml:lang="en">parental consent</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#MinimumAge">
+    <rdfs:label xml:lang="en">minimum age</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#KidsMode">
+    <rdfs:label xml:lang="en">Kids Mode</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#PersonalData">
+    <rdfs:label xml:lang="en">personal data</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#SpecialCategoriesOfPersonalData">
+    <rdfs:label xml:lang="en">special categories of personal data</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#DataMinimisation">
+    <rdfs:label xml:lang="en">data minimisation</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#Consent">
+    <rdfs:label xml:lang="en">consent</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#Profiling">
+    <rdfs:label xml:lang="en">profiling</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#ProhibitionOfProfilingBasedAdsToMinors">
+    <rdfs:label xml:lang="en">prohibition of profiling-based ads to minors</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#RecommenderSystems">
+    <rdfs:label xml:lang="en">recommender systems</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#RecommenderTransparency">
+    <rdfs:label xml:lang="en">recommender transparency</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#VeryLargeOnlinePlatforms">
+    <rdfs:label xml:lang="en">very large online platforms</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#SystemicRisk">
+    <rdfs:label xml:lang="en">systemic risk</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#Reporting">
+    <rdfs:label xml:lang="en">reporting</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#TrustedFlagger">
+    <rdfs:label xml:lang="en">trusted flagger</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#SaferInternetCentres">
+    <rdfs:label xml:lang="en">Safer Internet Centres</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#Inhope">
+    <rdfs:label xml:lang="en">INHOPE</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#116111Helpline">
+    <rdfs:label xml:lang="en">116 111 helpline</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#NonConsensualIntimateImages">
+    <rdfs:label xml:lang="en">non-consensual intimate images</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#Grooming">
+    <rdfs:label xml:lang="en">grooming</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#Cyberbullying">
+    <rdfs:label xml:lang="en">cyberbullying</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#TermsAndConditions">
+    <rdfs:label xml:lang="en">terms and conditions</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#IllegalContent">
+    <rdfs:label xml:lang="en">illegal content</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#User">
+    <rdfs:label xml:lang="en">user</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#UserContent">
+    <rdfs:label xml:lang="en">user content</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#ContentRemoval">
+    <rdfs:label xml:lang="en">content removal</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#NoticeAndAction">
+    <rdfs:label xml:lang="en">notice and action</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#ActualKnowledge">
+    <rdfs:label xml:lang="en">actual knowledge</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#MereConduit">
+    <rdfs:label xml:lang="en">mere conduit</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#OnlinePlatform">
+    <rdfs:label xml:lang="en">online platform</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#OnlineSearchEngine">
+    <rdfs:label xml:lang="en">online search engine</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#Trader">
+    <rdfs:label xml:lang="en">trader</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#Consumer">
+    <rdfs:label xml:lang="en">consumer</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#RecipientOfTheService">
+    <rdfs:label xml:lang="en">recipient of the service</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#DistanceContract">
+    <rdfs:label xml:lang="en">distance contract</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#OnlineInterface">
+    <rdfs:label xml:lang="en">online interface</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#AlgorithmicSystems">
+    <rdfs:label xml:lang="en">algorithmic systems</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#AdvertisingSystems">
+    <rdfs:label xml:lang="en">advertising systems</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#AdTargeting">
+    <rdfs:label xml:lang="en">ad targeting</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#DataController">
+    <rdfs:label xml:lang="en">data controller</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#DataProcessor">
+    <rdfs:label xml:lang="en">data processor</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#Representative">
+    <rdfs:label xml:lang="en">representative</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#DataSubjectRights">
+    <rdfs:label xml:lang="en">data subject rights</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#ConsentWithdrawal">
+    <rdfs:label xml:lang="en">consent withdrawal</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#AgeAppropriateDesign">
+    <rdfs:label xml:lang="en">age-appropriate design</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#EuropeanDigitalIdentity">
+    <rdfs:label xml:lang="en">European Digital Identity</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#NonRealImagery">
+    <rdfs:label xml:lang="en">non-real imagery</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#SensitivityScreen">
+    <rdfs:label xml:lang="en">sensitivity screen</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#ExploitativeIntimateImagery">
+    <rdfs:label xml:lang="en">exploitative intimate imagery</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#Gamification">
+    <rdfs:label xml:lang="en">gamification</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#LootBoxes">
+    <rdfs:label xml:lang="en">loot boxes</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#Datafication">
+    <rdfs:label xml:lang="en">datafication</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#MarketingToChildren">
+    <rdfs:label xml:lang="en">marketing to children</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#InfluencerMarketing">
+    <rdfs:label xml:lang="en">influencer marketing</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#TrustedSafetyPartners">
+    <rdfs:label xml:lang="en">trusted safety partners</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#NoticeProcessingTimelines">
+    <rdfs:label xml:lang="en">notice processing timelines</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#TraceabilityOfTraders">
+    <rdfs:label xml:lang="en">traceability of traders</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#StoringTransactionInfo">
+    <rdfs:label xml:lang="en">storing transaction info</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#TermsOfService">
+    <rdfs:label xml:lang="en">terms of service</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#PrivacyPolicy">
+    <rdfs:label xml:lang="en">privacy policy</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#CommunityStandards">
+    <rdfs:label xml:lang="en">community standards</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#AccountTermination">
+    <rdfs:label xml:lang="en">account termination</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#AccountSuspension">
+    <rdfs:label xml:lang="en">account suspension</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#UserReporting">
+    <rdfs:label xml:lang="en">user reporting</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#Appeals">
+    <rdfs:label xml:lang="en">appeals</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#SafeguardsAgainstMisuseOfNotices">
+    <rdfs:label xml:lang="en">safeguards against misuse of notices</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#ChildSexualAbuseMaterial">
+    <rdfs:subClassOf rdf:resource="http://w3id.org/child-protection-bfo#IllegalContentSuchAs"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#Profiling">
+    <rdfs:subClassOf rdf:resource="http://w3id.org/child-protection-bfo#AutomatedProcessingOfPersonal"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#ProhibitionOfProfilingBasedAdsToMinors">
+    <rdfs:subClassOf rdf:resource="http://w3id.org/child-protection-bfo#MinorQuot"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#NonConsensualIntimateImages">
+    <rdfs:subClassOf rdf:resource="http://w3id.org/child-protection-bfo#CyberViolenceRequiringRapidProcessing"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#OnlinePlatform">
+    <rdfs:subClassOf rdf:resource="http://w3id.org/child-protection-bfo#Minor"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#DistanceContract">
+    <rdfs:subClassOf rdf:resource="http://w3id.org/child-protection-bfo#ContractBetweenTraders"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/child-protection-bfo#Datafication">
+    <rdfs:subClassOf rdf:resource="http://w3id.org/child-protection-bfo#ValueQuot"/>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="http://w3id.org/child-protection-bfo#Flags">
+    <rdfs:label xml:lang="en">flags</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#Reporting"/>
+    <rdfs:range rdf:resource="http://w3id.org/child-protection-bfo#IllegalContent"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/child-protection-bfo#Includes">
+    <rdfs:label xml:lang="en">includes</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#AdTargeting"/>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#ChildSexualAbuseMaterial"/>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#ContentRemoval"/>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#SensitivityScreen"/>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#TermsAndConditions"/>
+    <rdfs:range rdf:resource="http://w3id.org/child-protection-bfo#IllegalContent"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/child-protection-bfo#IsIncludedIn">
+    <rdfs:label xml:lang="en">is_included_in</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#AdTargeting"/>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#ChildSexualAbuseMaterial"/>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#ContentRemoval"/>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#SensitivityScreen"/>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#TermsAndConditions"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/child-protection-bfo#IsReportedBy">
+    <rdfs:label xml:lang="en">is_reported_by</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#ChildSexualExploitation"/>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#TrustedSafetyPartners"/>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#UserReporting"/>
+    <rdfs:range rdf:resource="http://w3id.org/child-protection-bfo#User"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/child-protection-bfo#Removes">
+    <rdfs:label xml:lang="en">removes</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#ContentRemoval"/>
+    <rdfs:range rdf:resource="http://w3id.org/child-protection-bfo#IllegalContent"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/child-protection-bfo#Reports">
+    <rdfs:label xml:lang="en">reports</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#ChildSexualExploitation"/>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#TrustedSafetyPartners"/>
+    <rdfs:domain rdf:resource="http://w3id.org/child-protection-bfo#UserReporting"/>
+    <rdfs:range rdf:resource="http://w3id.org/child-protection-bfo#Reporting"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/child-protection-bfo#Age">
+    <rdfs:label xml:lang="en">age</rdfs:label>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/child-protection-bfo#Count">
+    <rdfs:label xml:lang="en">count</rdfs:label>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/child-protection-bfo#Date">
+    <rdfs:label xml:lang="en">date</rdfs:label>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/child-protection-bfo#Hash">
+    <rdfs:label xml:lang="en">hash</rdfs:label>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/child-protection-bfo#Id">
+    <rdfs:label xml:lang="en">id</rdfs:label>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/child-protection-bfo#Identifier">
+    <rdfs:label xml:lang="en">identifier</rdfs:label>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/child-protection-bfo#Language">
+    <rdfs:label xml:lang="en">language</rdfs:label>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/child-protection-bfo#Name">
+    <rdfs:label xml:lang="en">name</rdfs:label>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/child-protection-bfo#Number">
+    <rdfs:label xml:lang="en">number</rdfs:label>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/child-protection-bfo#Status">
+    <rdfs:label xml:lang="en">status</rdfs:label>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/child-protection-bfo#Time">
+    <rdfs:label xml:lang="en">time</rdfs:label>
+  </owl:DatatypeProperty>
+</rdf:RDF>

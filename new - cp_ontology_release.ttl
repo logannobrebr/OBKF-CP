@@ -1,0 +1,309 @@
+@prefix : <http://w3id.org/child-protection-bfo#> .
+@prefix cp: <http://w3id.org/child-protection-bfo#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cp: a owl:Ontology ; rdfs:label "Child Protection Ontology — Reasoner-ready"@en .
+
+cp:ObjectBucket a owl:Class ; rdfs:label "ObjectBucket"@en .
+cp:ProcessBucket a owl:Class ; rdfs:label "ProcessBucket"@en .
+cp:InfoEntityBucket a owl:Class ; rdfs:label "InfoEntityBucket"@en .
+cp:RoleBucket a owl:Class ; rdfs:label "RoleBucket"@en .
+cp:DispositionBucket a owl:Class ; rdfs:label "DispositionBucket"@en .
+cp:QualityBucket a owl:Class ; rdfs:label "QualityBucket"@en .
+[ a owl:AllDisjointClasses ; owl:members ( cp:ObjectBucket cp:ProcessBucket cp:InfoEntityBucket cp:RoleBucket cp:DispositionBucket cp:QualityBucket ) ] .
+
+### Classes ###
+cp:Child a owl:Class ; rdfs:label "child"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:ChildSexualAbuseMaterial a owl:Class ; rdfs:label "child sexual abuse material"@en ; rdfs:subClassOf cp:InfoEntityBucket .
+cp:ChildSexualExploitation a owl:Class ; rdfs:label "child sexual exploitation"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:AgeVerification a owl:Class ; rdfs:label "age verification"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:ParentalConsent a owl:Class ; rdfs:label "parental consent"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:MinimumAge a owl:Class ; rdfs:label "minimum age"@en ; rdfs:subClassOf cp:InfoEntityBucket .
+cp:KidsMode a owl:Class ; rdfs:label "Kids Mode"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:PersonalData a owl:Class ; rdfs:label "personal data"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:SpecialCategoriesOfPersonalData a owl:Class ; rdfs:label "special categories of personal data"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:DataMinimisation a owl:Class ; rdfs:label "data minimisation"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:Consent a owl:Class ; rdfs:label "consent"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:Profiling a owl:Class ; rdfs:label "profiling"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:ProhibitionOfProfilingBasedAdsToMinors a owl:Class ; rdfs:label "prohibition of profiling-based ads to minors"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:RecommenderSystems a owl:Class ; rdfs:label "recommender systems"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:RecommenderTransparency a owl:Class ; rdfs:label "recommender transparency"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:VeryLargeOnlinePlatforms a owl:Class ; rdfs:label "very large online platforms"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:SystemicRisk a owl:Class ; rdfs:label "systemic risk"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:Reporting a owl:Class ; rdfs:label "reporting"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:TrustedFlagger a owl:Class ; rdfs:label "trusted flagger"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:SaferInternetCentres a owl:Class ; rdfs:label "Safer Internet Centres"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:Inhope a owl:Class ; rdfs:label "INHOPE"@en ; rdfs:subClassOf cp:InfoEntityBucket .
+cp:116111Helpline a owl:Class ; rdfs:label "116 111 helpline"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:NonConsensualIntimateImages a owl:Class ; rdfs:label "non-consensual intimate images"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:Grooming a owl:Class ; rdfs:label "grooming"@en ; rdfs:subClassOf cp:DispositionBucket .
+cp:Cyberbullying a owl:Class ; rdfs:label "cyberbullying"@en ; rdfs:subClassOf cp:InfoEntityBucket .
+cp:TermsAndConditions a owl:Class ; rdfs:label "terms and conditions"@en ; rdfs:subClassOf cp:InfoEntityBucket .
+cp:IllegalContent a owl:Class ; rdfs:label "illegal content"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:User a owl:Class ; rdfs:label "user"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:UserContent a owl:Class ; rdfs:label "user content"@en ; rdfs:subClassOf cp:InfoEntityBucket .
+cp:ContentRemoval a owl:Class ; rdfs:label "content removal"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:NoticeAndAction a owl:Class ; rdfs:label "notice and action"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:ActualKnowledge a owl:Class ; rdfs:label "actual knowledge"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:MereConduit a owl:Class ; rdfs:label "mere conduit"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:OnlinePlatform a owl:Class ; rdfs:label "online platform"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:OnlineSearchEngine a owl:Class ; rdfs:label "online search engine"@en ; rdfs:subClassOf cp:InfoEntityBucket .
+cp:Trader a owl:Class ; rdfs:label "trader"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:Consumer a owl:Class ; rdfs:label "consumer"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:RecipientOfTheService a owl:Class ; rdfs:label "recipient of the service"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:DistanceContract a owl:Class ; rdfs:label "distance contract"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:OnlineInterface a owl:Class ; rdfs:label "online interface"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:AlgorithmicSystems a owl:Class ; rdfs:label "algorithmic systems"@en ; rdfs:subClassOf cp:DispositionBucket .
+cp:AdvertisingSystems a owl:Class ; rdfs:label "advertising systems"@en ; rdfs:subClassOf cp:DispositionBucket .
+cp:AdTargeting a owl:Class ; rdfs:label "ad targeting"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:DataController a owl:Class ; rdfs:label "data controller"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:DataProcessor a owl:Class ; rdfs:label "data processor"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:Representative a owl:Class ; rdfs:label "representative"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:DataSubjectRights a owl:Class ; rdfs:label "data subject rights"@en ; rdfs:subClassOf cp:DispositionBucket .
+cp:ConsentWithdrawal a owl:Class ; rdfs:label "consent withdrawal"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:AgeAppropriateDesign a owl:Class ; rdfs:label "age-appropriate design"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:EuropeanDigitalIdentity a owl:Class ; rdfs:label "European Digital Identity"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:NonRealImagery a owl:Class ; rdfs:label "non-real imagery"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:SensitivityScreen a owl:Class ; rdfs:label "sensitivity screen"@en ; rdfs:subClassOf cp:InfoEntityBucket .
+cp:ExploitativeIntimateImagery a owl:Class ; rdfs:label "exploitative intimate imagery"@en ; rdfs:subClassOf cp:InfoEntityBucket .
+cp:Gamification a owl:Class ; rdfs:label "gamification"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:LootBoxes a owl:Class ; rdfs:label "loot boxes"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:Datafication a owl:Class ; rdfs:label "datafication"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:MarketingToChildren a owl:Class ; rdfs:label "marketing to children"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:InfluencerMarketing a owl:Class ; rdfs:label "influencer marketing"@en ; rdfs:subClassOf cp:InfoEntityBucket .
+cp:TrustedSafetyPartners a owl:Class ; rdfs:label "trusted safety partners"@en ; rdfs:subClassOf cp:InfoEntityBucket .
+cp:NoticeProcessingTimelines a owl:Class ; rdfs:label "notice processing timelines"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:TraceabilityOfTraders a owl:Class ; rdfs:label "traceability of traders"@en ; rdfs:subClassOf cp:DispositionBucket .
+cp:StoringTransactionInfo a owl:Class ; rdfs:label "storing transaction info"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:TermsOfService a owl:Class ; rdfs:label "terms of service"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:PrivacyPolicy a owl:Class ; rdfs:label "privacy policy"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:CommunityStandards a owl:Class ; rdfs:label "community standards"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:AccountTermination a owl:Class ; rdfs:label "account termination"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:AccountSuspension a owl:Class ; rdfs:label "account suspension"@en ; rdfs:subClassOf cp:ObjectBucket .
+cp:UserReporting a owl:Class ; rdfs:label "user reporting"@en ; rdfs:subClassOf cp:InfoEntityBucket .
+cp:Appeals a owl:Class ; rdfs:label "appeals"@en ; rdfs:subClassOf cp:ProcessBucket .
+cp:SafeguardsAgainstMisuseOfNotices a owl:Class ; rdfs:label "safeguards against misuse of notices"@en ; rdfs:subClassOf cp:ProcessBucket .
+
+### Subclass axioms from Stage 3 ###
+cp:ChildSexualAbuseMaterial rdfs:subClassOf cp:IllegalContentSuchAs .
+cp:Profiling rdfs:subClassOf cp:AutomatedProcessingOfPersonal .
+cp:ProhibitionOfProfilingBasedAdsToMinors rdfs:subClassOf cp:Minor .
+cp:NonConsensualIntimateImages rdfs:subClassOf cp:CyberViolenceRequiringRapidProcessing .
+cp:OnlinePlatform rdfs:subClassOf cp:Minor .
+cp:DistanceContract rdfs:subClassOf cp:ContractBetweenTraders .
+cp:Datafication rdfs:subClassOf cp:Value .
+
+### Object Properties ###
+cp:Flags a owl:ObjectProperty ; rdfs:label "flags"@en .
+cp:Includes a owl:ObjectProperty ; rdfs:label "includes"@en .
+cp:IsIncludedIn a owl:ObjectProperty ; rdfs:label "is_included_in"@en .
+cp:IsReportedBy a owl:ObjectProperty ; rdfs:label "is_reported_by"@en .
+cp:Removes a owl:ObjectProperty ; rdfs:label "removes"@en .
+cp:Reports a owl:ObjectProperty ; rdfs:label "reports"@en .
+cp:Haspart owl:inverseOf cp:Partof .
+cp:Includes owl:inverseOf cp:IsIncludedIn .
+cp:Contains owl:inverseOf cp:IsContainedIn .
+cp:Reports owl:inverseOf cp:IsReportedBy .
+cp:Blocks owl:inverseOf cp:IsBlockedBy .
+cp:Bans owl:inverseOf cp:IsBannedBy .
+cp:Targets owl:inverseOf cp:IsTargetedBy .
+cp:Contacts owl:inverseOf cp:IsContactedBy .
+cp:Participatesin owl:inverseOf cp:Hasparticipant .
+cp:Regulates owl:inverseOf cp:IsRegulatedBy .
+cp:Haspart a owl:TransitiveProperty .
+cp:Partof a owl:TransitiveProperty .
+
+### Domain/Range ###
+cp:Includes rdfs:domain cp:ChildSexualAbuseMaterial .
+cp:Includes rdfs:range cp:IllegalContent .
+cp:IsIncludedIn rdfs:domain cp:ChildSexualAbuseMaterial .
+cp:IsIncludedIn rdfs:range cp:Nan .
+cp:IsReportedBy rdfs:domain cp:ChildSexualExploitation .
+cp:IsReportedBy rdfs:range cp:User .
+cp:Reports rdfs:domain cp:ChildSexualExploitation .
+cp:Reports rdfs:range cp:Reporting .
+cp:Flags rdfs:domain cp:Reporting .
+cp:Flags rdfs:range cp:IllegalContent .
+cp:Includes rdfs:domain cp:TermsAndConditions .
+cp:Includes rdfs:range cp:IllegalContent .
+cp:IsIncludedIn rdfs:domain cp:TermsAndConditions .
+cp:IsIncludedIn rdfs:range cp:Nan .
+cp:Includes rdfs:domain cp:ContentRemoval .
+cp:Includes rdfs:range cp:IllegalContent .
+cp:IsIncludedIn rdfs:domain cp:ContentRemoval .
+cp:IsIncludedIn rdfs:range cp:Nan .
+cp:Removes rdfs:domain cp:ContentRemoval .
+cp:Removes rdfs:range cp:IllegalContent .
+cp:Includes rdfs:domain cp:AdTargeting .
+cp:Includes rdfs:range cp:IllegalContent .
+cp:IsIncludedIn rdfs:domain cp:AdTargeting .
+cp:IsIncludedIn rdfs:range cp:Nan .
+cp:Includes rdfs:domain cp:SensitivityScreen .
+cp:Includes rdfs:range cp:IllegalContent .
+cp:IsIncludedIn rdfs:domain cp:SensitivityScreen .
+cp:IsIncludedIn rdfs:range cp:Nan .
+cp:IsReportedBy rdfs:domain cp:TrustedSafetyPartners .
+cp:IsReportedBy rdfs:range cp:User .
+cp:Reports rdfs:domain cp:TrustedSafetyPartners .
+cp:Reports rdfs:range cp:Reporting .
+cp:IsReportedBy rdfs:domain cp:UserReporting .
+cp:IsReportedBy rdfs:range cp:User .
+cp:Reports rdfs:domain cp:UserReporting .
+cp:Reports rdfs:range cp:Reporting .
+
+### Data Properties ###
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Number a owl:DatatypeProperty ; rdfs:label "number"@en .
+cp:Number rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Identifier a owl:DatatypeProperty ; rdfs:label "identifier"@en .
+cp:Identifier rdfs:range xsd:string .
+cp:Name a owl:DatatypeProperty ; rdfs:label "name"@en .
+cp:Name rdfs:range xsd:string .
+cp:Count a owl:DatatypeProperty ; rdfs:label "count"@en .
+cp:Count rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Status a owl:DatatypeProperty ; rdfs:label "status"@en .
+cp:Status rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Count a owl:DatatypeProperty ; rdfs:label "count"@en .
+cp:Count rdfs:range xsd:integer .
+cp:Number a owl:DatatypeProperty ; rdfs:label "number"@en .
+cp:Number rdfs:range xsd:integer .
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Date a owl:DatatypeProperty ; rdfs:label "date"@en .
+cp:Date rdfs:range xsd:date .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Name a owl:DatatypeProperty ; rdfs:label "name"@en .
+cp:Name rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Hash a owl:DatatypeProperty ; rdfs:label "hash"@en .
+cp:Hash rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Language a owl:DatatypeProperty ; rdfs:label "language"@en .
+cp:Language rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Count a owl:DatatypeProperty ; rdfs:label "count"@en .
+cp:Count rdfs:range xsd:integer .
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Time a owl:DatatypeProperty ; rdfs:label "time"@en .
+cp:Time rdfs:range xsd:time .
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Time a owl:DatatypeProperty ; rdfs:label "time"@en .
+cp:Time rdfs:range xsd:time .
+cp:Age a owl:DatatypeProperty ; rdfs:label "age"@en .
+cp:Age rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Time a owl:DatatypeProperty ; rdfs:label "time"@en .
+cp:Time rdfs:range xsd:time .
+cp:Count a owl:DatatypeProperty ; rdfs:label "count"@en .
+cp:Count rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Count a owl:DatatypeProperty ; rdfs:label "count"@en .
+cp:Count rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Count a owl:DatatypeProperty ; rdfs:label "count"@en .
+cp:Count rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Count a owl:DatatypeProperty ; rdfs:label "count"@en .
+cp:Count rdfs:range xsd:integer .
+cp:Id a owl:DatatypeProperty ; rdfs:label "id"@en .
+cp:Id rdfs:range xsd:string .
+cp:Count a owl:DatatypeProperty ; rdfs:label "count"@en .
+cp:Count rdfs:range xsd:integer .
+cp:Count a owl:DatatypeProperty ; rdfs:label "count"@en .
+cp:Count rdfs:range xsd:integer .

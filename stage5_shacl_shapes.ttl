@@ -1,0 +1,754 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix cp: <http://w3id.org/child-protection-bfo#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+cp:ChildShape a sh:NodeShape ;
+  sh:targetClass cp:Child ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:ChildSexualAbuseMaterialShape a sh:NodeShape ;
+  sh:targetClass cp:ChildSexualAbuseMaterial ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:ChildSexualExploitationShape a sh:NodeShape ;
+  sh:targetClass cp:ChildSexualExploitation ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:AgeVerificationShape a sh:NodeShape ;
+  sh:targetClass cp:AgeVerification ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:ParentalConsentShape a sh:NodeShape ;
+  sh:targetClass cp:ParentalConsent ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:MinimumAgeShape a sh:NodeShape ;
+  sh:targetClass cp:MinimumAge ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:KidsModeShape a sh:NodeShape ;
+  sh:targetClass cp:KidsMode ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:PersonalDataShape a sh:NodeShape ;
+  sh:targetClass cp:PersonalData ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:SpecialCategoriesOfPersonalDataShape a sh:NodeShape ;
+  sh:targetClass cp:SpecialCategoriesOfPersonalData ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:DataMinimisationShape a sh:NodeShape ;
+  sh:targetClass cp:DataMinimisation ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:ConsentShape a sh:NodeShape ;
+  sh:targetClass cp:Consent ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:ProfilingShape a sh:NodeShape ;
+  sh:targetClass cp:Profiling ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:ProhibitionOfProfilingBasedAdsToMinorsShape a sh:NodeShape ;
+  sh:targetClass cp:ProhibitionOfProfilingBasedAdsToMinors ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:RecommenderSystemsShape a sh:NodeShape ;
+  sh:targetClass cp:RecommenderSystems ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:RecommenderTransparencyShape a sh:NodeShape ;
+  sh:targetClass cp:RecommenderTransparency ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:VeryLargeOnlinePlatformsShape a sh:NodeShape ;
+  sh:targetClass cp:VeryLargeOnlinePlatforms ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:SystemicRiskShape a sh:NodeShape ;
+  sh:targetClass cp:SystemicRisk ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:ReportingShape a sh:NodeShape ;
+  sh:targetClass cp:Reporting ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:TrustedFlaggerShape a sh:NodeShape ;
+  sh:targetClass cp:TrustedFlagger ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:SaferInternetCentresShape a sh:NodeShape ;
+  sh:targetClass cp:SaferInternetCentres ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:InhopeShape a sh:NodeShape ;
+  sh:targetClass cp:Inhope ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:116111HelplineShape a sh:NodeShape ;
+  sh:targetClass cp:116111Helpline ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:NonConsensualIntimateImagesShape a sh:NodeShape ;
+  sh:targetClass cp:NonConsensualIntimateImages ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:GroomingShape a sh:NodeShape ;
+  sh:targetClass cp:Grooming ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:CyberbullyingShape a sh:NodeShape ;
+  sh:targetClass cp:Cyberbullying ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:TermsAndConditionsShape a sh:NodeShape ;
+  sh:targetClass cp:TermsAndConditions ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:IllegalContentShape a sh:NodeShape ;
+  sh:targetClass cp:IllegalContent ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:UserShape a sh:NodeShape ;
+  sh:targetClass cp:User ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:UserContentShape a sh:NodeShape ;
+  sh:targetClass cp:UserContent ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:ContentRemovalShape a sh:NodeShape ;
+  sh:targetClass cp:ContentRemoval ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:NoticeAndActionShape a sh:NodeShape ;
+  sh:targetClass cp:NoticeAndAction ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:ActualKnowledgeShape a sh:NodeShape ;
+  sh:targetClass cp:ActualKnowledge ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:MereConduitShape a sh:NodeShape ;
+  sh:targetClass cp:MereConduit ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:OnlinePlatformShape a sh:NodeShape ;
+  sh:targetClass cp:OnlinePlatform ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:OnlineSearchEngineShape a sh:NodeShape ;
+  sh:targetClass cp:OnlineSearchEngine ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:TraderShape a sh:NodeShape ;
+  sh:targetClass cp:Trader ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:ConsumerShape a sh:NodeShape ;
+  sh:targetClass cp:Consumer ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:RecipientOfTheServiceShape a sh:NodeShape ;
+  sh:targetClass cp:RecipientOfTheService ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:DistanceContractShape a sh:NodeShape ;
+  sh:targetClass cp:DistanceContract ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:OnlineInterfaceShape a sh:NodeShape ;
+  sh:targetClass cp:OnlineInterface ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:AlgorithmicSystemsShape a sh:NodeShape ;
+  sh:targetClass cp:AlgorithmicSystems ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:AdvertisingSystemsShape a sh:NodeShape ;
+  sh:targetClass cp:AdvertisingSystems ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:AdTargetingShape a sh:NodeShape ;
+  sh:targetClass cp:AdTargeting ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:DataControllerShape a sh:NodeShape ;
+  sh:targetClass cp:DataController ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:DataProcessorShape a sh:NodeShape ;
+  sh:targetClass cp:DataProcessor ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:RepresentativeShape a sh:NodeShape ;
+  sh:targetClass cp:Representative ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:DataSubjectRightsShape a sh:NodeShape ;
+  sh:targetClass cp:DataSubjectRights ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:ConsentWithdrawalShape a sh:NodeShape ;
+  sh:targetClass cp:ConsentWithdrawal ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:AgeAppropriateDesignShape a sh:NodeShape ;
+  sh:targetClass cp:AgeAppropriateDesign ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:EuropeanDigitalIdentityShape a sh:NodeShape ;
+  sh:targetClass cp:EuropeanDigitalIdentity ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:NonRealImageryShape a sh:NodeShape ;
+  sh:targetClass cp:NonRealImagery ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:SensitivityScreenShape a sh:NodeShape ;
+  sh:targetClass cp:SensitivityScreen ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:ExploitativeIntimateImageryShape a sh:NodeShape ;
+  sh:targetClass cp:ExploitativeIntimateImagery ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:GamificationShape a sh:NodeShape ;
+  sh:targetClass cp:Gamification ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:LootBoxesShape a sh:NodeShape ;
+  sh:targetClass cp:LootBoxes ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:DataficationShape a sh:NodeShape ;
+  sh:targetClass cp:Datafication ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:MarketingToChildrenShape a sh:NodeShape ;
+  sh:targetClass cp:MarketingToChildren ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:InfluencerMarketingShape a sh:NodeShape ;
+  sh:targetClass cp:InfluencerMarketing ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:TrustedSafetyPartnersShape a sh:NodeShape ;
+  sh:targetClass cp:TrustedSafetyPartners ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:NoticeProcessingTimelinesShape a sh:NodeShape ;
+  sh:targetClass cp:NoticeProcessingTimelines ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:TraceabilityOfTradersShape a sh:NodeShape ;
+  sh:targetClass cp:TraceabilityOfTraders ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:StoringTransactionInfoShape a sh:NodeShape ;
+  sh:targetClass cp:StoringTransactionInfo ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:TermsOfServiceShape a sh:NodeShape ;
+  sh:targetClass cp:TermsOfService ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:PrivacyPolicyShape a sh:NodeShape ;
+  sh:targetClass cp:PrivacyPolicy ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:CommunityStandardsShape a sh:NodeShape ;
+  sh:targetClass cp:CommunityStandards ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:AccountTerminationShape a sh:NodeShape ;
+  sh:targetClass cp:AccountTermination ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:AccountSuspensionShape a sh:NodeShape ;
+  sh:targetClass cp:AccountSuspension ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:UserReportingShape a sh:NodeShape ;
+  sh:targetClass cp:UserReporting ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:AppealsShape a sh:NodeShape ;
+  sh:targetClass cp:Appeals ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:SafeguardsAgainstMisuseOfNoticesShape a sh:NodeShape ;
+  sh:targetClass cp:SafeguardsAgainstMisuseOfNotices ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:message "Label is required."@en ] .
+
+cp:IncludesShape a sh:PropertyShape ;
+  sh:path cp:Includes ;
+  sh:class cp:IllegalContent ;
+  sh:message "Range must be an instance of cp:IllegalContent"@en .
+
+cp:IncludesShape a sh:PropertyShape ;
+  sh:path cp:Includes ;
+  sh:class cp:IllegalContent ;
+  sh:message "Range must be an instance of cp:IllegalContent"@en .
+
+cp:IncludesShape a sh:PropertyShape ;
+  sh:path cp:Includes ;
+  sh:class cp:IllegalContent ;
+  sh:message "Range must be an instance of cp:IllegalContent"@en .
+
+cp:IncludesShape a sh:PropertyShape ;
+  sh:path cp:Includes ;
+  sh:class cp:IllegalContent ;
+  sh:message "Range must be an instance of cp:IllegalContent"@en .
+
+cp:IncludesShape a sh:PropertyShape ;
+  sh:path cp:Includes ;
+  sh:class cp:IllegalContent ;
+  sh:message "Range must be an instance of cp:IllegalContent"@en .
+
+cp:IsIncludedInShape a sh:PropertyShape ;
+  sh:path cp:IsIncludedIn ;
+  sh:class cp:Nan ;
+  sh:message "Range must be an instance of cp:Nan"@en .
+
+cp:IsIncludedInShape a sh:PropertyShape ;
+  sh:path cp:IsIncludedIn ;
+  sh:class cp:Nan ;
+  sh:message "Range must be an instance of cp:Nan"@en .
+
+cp:IsIncludedInShape a sh:PropertyShape ;
+  sh:path cp:IsIncludedIn ;
+  sh:class cp:Nan ;
+  sh:message "Range must be an instance of cp:Nan"@en .
+
+cp:IsIncludedInShape a sh:PropertyShape ;
+  sh:path cp:IsIncludedIn ;
+  sh:class cp:Nan ;
+  sh:message "Range must be an instance of cp:Nan"@en .
+
+cp:IsIncludedInShape a sh:PropertyShape ;
+  sh:path cp:IsIncludedIn ;
+  sh:class cp:Nan ;
+  sh:message "Range must be an instance of cp:Nan"@en .
+
+cp:IsReportedByShape a sh:PropertyShape ;
+  sh:path cp:IsReportedBy ;
+  sh:class cp:User ;
+  sh:message "Range must be an instance of cp:User"@en .
+
+cp:IsReportedByShape a sh:PropertyShape ;
+  sh:path cp:IsReportedBy ;
+  sh:class cp:User ;
+  sh:message "Range must be an instance of cp:User"@en .
+
+cp:IsReportedByShape a sh:PropertyShape ;
+  sh:path cp:IsReportedBy ;
+  sh:class cp:User ;
+  sh:message "Range must be an instance of cp:User"@en .
+
+cp:ReportsShape a sh:PropertyShape ;
+  sh:path cp:Reports ;
+  sh:class cp:Reporting ;
+  sh:message "Range must be an instance of cp:Reporting"@en .
+
+cp:ReportsShape a sh:PropertyShape ;
+  sh:path cp:Reports ;
+  sh:class cp:Reporting ;
+  sh:message "Range must be an instance of cp:Reporting"@en .
+
+cp:ReportsShape a sh:PropertyShape ;
+  sh:path cp:Reports ;
+  sh:class cp:Reporting ;
+  sh:message "Range must be an instance of cp:Reporting"@en .
+
+cp:FlagsShape a sh:PropertyShape ;
+  sh:path cp:Flags ;
+  sh:class cp:IllegalContent ;
+  sh:message "Range must be an instance of cp:IllegalContent"@en .
+
+cp:RemovesShape a sh:PropertyShape ;
+  sh:path cp:Removes ;
+  sh:class cp:IllegalContent ;
+  sh:message "Range must be an instance of cp:IllegalContent"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:NumberShape a sh:PropertyShape ;
+  sh:path cp:Number ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdentifierShape a sh:PropertyShape ;
+  sh:path cp:Identifier ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:NameShape a sh:PropertyShape ;
+  sh:path cp:Name ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:CountShape a sh:PropertyShape ;
+  sh:path cp:Count ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:StatusShape a sh:PropertyShape ;
+  sh:path cp:Status ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:CountShape a sh:PropertyShape ;
+  sh:path cp:Count ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:NumberShape a sh:PropertyShape ;
+  sh:path cp:Number ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:DateShape a sh:PropertyShape ;
+  sh:path cp:Date ;
+  sh:datatype xsd:date ;
+  sh:message "Datatype must be xsd:date"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:NameShape a sh:PropertyShape ;
+  sh:path cp:Name ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:HashShape a sh:PropertyShape ;
+  sh:path cp:Hash ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:LanguageShape a sh:PropertyShape ;
+  sh:path cp:Language ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:CountShape a sh:PropertyShape ;
+  sh:path cp:Count ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:TimeShape a sh:PropertyShape ;
+  sh:path cp:Time ;
+  sh:datatype xsd:time ;
+  sh:message "Datatype must be xsd:time"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:TimeShape a sh:PropertyShape ;
+  sh:path cp:Time ;
+  sh:datatype xsd:time ;
+  sh:message "Datatype must be xsd:time"@en .
+
+cp:AgeShape a sh:PropertyShape ;
+  sh:path cp:Age ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:TimeShape a sh:PropertyShape ;
+  sh:path cp:Time ;
+  sh:datatype xsd:time ;
+  sh:message "Datatype must be xsd:time"@en .
+
+cp:CountShape a sh:PropertyShape ;
+  sh:path cp:Count ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:CountShape a sh:PropertyShape ;
+  sh:path cp:Count ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:CountShape a sh:PropertyShape ;
+  sh:path cp:Count ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:CountShape a sh:PropertyShape ;
+  sh:path cp:Count ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:IdShape a sh:PropertyShape ;
+  sh:path cp:Id ;
+  sh:datatype xsd:string ;
+  sh:message "Datatype must be xsd:string"@en .
+
+cp:CountShape a sh:PropertyShape ;
+  sh:path cp:Count ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .
+
+cp:CountShape a sh:PropertyShape ;
+  sh:path cp:Count ;
+  sh:datatype xsd:integer ;
+  sh:message "Datatype must be xsd:integer"@en .

@@ -1,0 +1,11 @@
+# List classes without parents (orphans)
+SELECT ?cls WHERE { ?cls a owl:Class . FILTER NOT EXISTS { ?cls rdfs:subClassOf ?p . } }
+
+# Find object properties lacking rdfs:range
+SELECT ?p WHERE { ?p a owl:ObjectProperty . FILTER NOT EXISTS { ?p rdfs:range ?r . } }
+
+# Check for partonomy transitivity candidates (heuristic)
+CONSTRUCT { ?a :partOf ?c } WHERE { ?a :partOf ?b . ?b :partOf ?c . } # expect entailment
+
+# Governance competency: who reported what?
+SELECT ?reporter ?item WHERE { ?reporter :reports ?item . } LIMIT 50
